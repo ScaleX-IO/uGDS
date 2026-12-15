@@ -214,6 +214,8 @@ uGDS originated from the motivation experiments in CoPilotIO:
 
 ## Contact
 
+See [Maintainers](docs/maintainers.md) for the project founders and maintainers.
+
 - Guanyi Chen — felixlinker02@gmail.com — [chengy-sysu.github.io](https://chengy-sysu.github.io)
 - Jian Zhang — jianz@hkust-gz.edu.cn — [sosp.dev](https://sosp.dev)
 
