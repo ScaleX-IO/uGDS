@@ -7,3 +7,4 @@
 
 - Jing Wei ([@silence-breaker](https://github.com/silence-breaker))
 - Guanyi Chen ([@chengy-sysu](https://github.com/chengy-sysu))
+- Chuyu Zhang ([@TonyZhang-graph](https://github.com/TonyZhang-graph))
